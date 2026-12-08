@@ -22,14 +22,14 @@ export class ResumeComponent {
 
   experience = [
     {
-      position: 'Part-time Full Stack Web Developer',
-      company: 'Quanby Solutions Inc.',
-      period: '2024 - Present',
+      position: 'Software Engineer',
+      company: 'Quanby Solutions, Inc.',
+      period: 'Oct 2024 - Jun 2025',
       responsibilities: [
-        'Develop and maintain web applications using Angular and Laravel',
-        'Implement responsive designs and ensure cross-browser compatibility',
-        'Collaborate with team members using Git for version control',
-        'Optimize application performance and database queries'
+        'Developed and maintained web applications using Angular and Laravel',
+        'Implemented responsive designs and ensured cross-browser compatibility',
+        'Collaborated with team members using Git for version control',
+        'Optimized application performance and database queries'
       ]
     },
     {

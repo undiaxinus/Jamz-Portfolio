@@ -12,7 +12,7 @@ import { RouterModule } from '@angular/router';
 export class HeroComponent {
   personalInfo = {
     name: 'Jamille B. Anonuevo',
-    title: 'Full Stack Developer',
+    title: 'Software Engineer',
     description: 'Passionate about creating innovative web solutions and turning ideas into reality.',
     location: 'Sto. Domingo, Albay, Philippines',
     profileImage: '../../assets/jamz.jpg'
