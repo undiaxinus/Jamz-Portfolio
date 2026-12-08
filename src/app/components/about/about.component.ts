@@ -31,10 +31,10 @@ export class AboutComponent {
 
   experiences = [
     {
-      year: 'Oct 2024 - Jun 2025',
-      title: 'Software Engineer',
-      company: 'Quanby Solutions, Inc.',
-      description: 'Developed and maintained web applications across the frontend and backend.'
+      year: '2024 - Present',
+      title: 'Part-time Full Stack Web Developer',
+      company: 'Quanby Solutions Inc.',
+      description: 'Continuing to develop and maintain web applications while focusing on both frontend and backend development after successful internship completion.'
     },
     {
       year: '2023 - Present',
